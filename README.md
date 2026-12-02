@@ -17,6 +17,17 @@ each person. The summary is written by AI when you want it (local or cloud backe
 
 ---
 
+<!-- watch-it-play:start -->
+## See it in action
+
+A narrated tour of JiraSummary (Nova's AI voice; all data on screen is synthetic sample data).
+
+**[JiraSummary: a weekly team summary from Jira, written by a local model](https://www.youtube.com/watch?v=YKzJWkITXfs)**
+
+<a href="https://www.youtube.com/watch?v=YKzJWkITXfs"><img src="https://img.youtube.com/vi/YKzJWkITXfs/hqdefault.jpg" width="640" alt="JiraSummary: a weekly team summary from Jira, written by a local model"></a>
+
+<!-- watch-it-play:end -->
+
 ## Contents
 
 - [Features](#features)
